@@ -1,0 +1,199 @@
+/* 🪄 Harry Potter Theme CSS */
+
+/* พื้นหลัง parchment */
+body {
+  font-family: "Cinzel Decorative", "Garamond", Georgia, serif;
+  background: #f8f1e4;
+  margin: 0;
+  padding: 0;
+  color: #2b1d0e;
+}
+
+/* กล่องค้นหา */
+.searchbox {
+  padding: 20px;
+  text-align: center;
+  background-color: rgba(255, 253, 247, 0.85);
+  border: 2px solid #946b2d; /* Ravenclaw bronze */
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(43, 29, 14, 0.15);
+}
+
+.searchbox input {
+  padding: 10px 15px;
+  font-size: 16px;
+  width: 300px;
+  max-width: 90%;
+  border: 2px solid #7f0909; /* Gryffindor red */
+  border-radius: 10px;
+  background-color: #fffdf7;
+  transition: all 0.3s ease;
+}
+
+.searchbox input:focus {
+  border-color: #d4af37; /* Gryffindor gold */
+  outline: none;
+  box-shadow: 0 0 8px #d4af37;
+}
+
+/* รายการหนังสือ */
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+/* รายการแต่ละเล่ม */
+.bookItem {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  background-color: #fffdf7;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 15px 20px;
+  border: 2px solid #1a472a; /* Slytherin green */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.bookItem:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 18px #d4af37; /* Golden glow */
+}
+
+/* รูปภาพ */
+.bookImage img {
+  border-radius: 10px;
+  max-width: 150px;
+  height: auto;
+  object-fit: cover;
+  border: 3px solid #ecb939; /* Hufflepuff yellow */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* รายละเอียดหนังสือ */
+.bookTitle {
+  font-size: 22px;
+  font-weight: bold;
+  color: #7f0909; /* Gryffindor red */
+  font-family: "Cinzel Decorative", "Garamond", serif;
+  margin-top: 5px;
+}
+
+.bookAuthor {
+  font-size: 16px;
+  color: #5a4633;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.bookPrice {
+  font-size: 18px;
+  color: #2e7d32; /* green for galleons */
+  font-weight: bold;/* General Reset */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 2rem;
+  color: #333;
+}
+
+/* Search Box */
+.searchbox {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.searchbox input {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+  transition: border-color 0.3s ease;
+}
+
+.searchbox input:focus {
+  border-color: #0078d7;
+  outline: none;
+}
+
+/* Book List Container */
+.bookList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* Individual Book Item */
+.bookItem {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.bookItem:hover {
+  transform: translateY(-5px);
+}
+
+/* Book Image */
+.bookImage img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Book Title */
+.bookTitle {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 0.8rem;
+  color: #222;
+}
+
+/* Author */
+.bookAuthor {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.4rem;
+}
+
+/* Price */
+.bookPrice {
+  font-size: 1rem;
+  color: #0078d7;
+  font-weight: 600;
+  margin-top: 0.6rem;
+}
+  margin-top: 6px;
+  background: linear-gradient(120deg, #ecb939, #fff3a0);
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .bookItem {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bookImage img {
+    max-width: 120px;
+  }
+}
